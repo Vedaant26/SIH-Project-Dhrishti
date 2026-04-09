@@ -15,7 +15,7 @@ st.set_page_config(
     layout="centered",  # Page layout option
 )
 
-GOOGLE_API_KEY = os.getenv("AIzaSyAXU1QJojTp2obGOtRaUOpSvDB3rtwi0DY")
+GOOGLE_API_KEY = os.getenv("PUT YOU OWN ")
 
 # Set up Google Gemini-Pro AI model
 gen_ai.configure(api_key=GOOGLE_API_KEY)
