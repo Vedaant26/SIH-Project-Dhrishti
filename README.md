@@ -148,8 +148,8 @@ DRISHTI delivers significant improvements across key performance indicators:
 
 | Member | Role | Expertise |
 |--------|------|-----------|
-| **Samridh Singh** | Team Lead |IoT, Edge Computing,Managing Team |
-| **Vedaant Mitra** | Machine Learning Developer | ML/AI, Predictive Analytics, Project Management, System ArchitectureIoT, Edge Computing |
+| **Vedaant Mitra** | Team Lead |ML/AI, Predictive Analytics, Project Management,Managing Team |
+| **Samridh Singh** | Frontend Developer | System ArchitectureIoT, Edge Computing |
 | **Ocean Bhatnagar** | IoT Developer | IoT, Edge Computing |
 | **Khushal Gupta** | Backend Developer | Distributed Systems, Data Engineering |
 | **Pranav R** | Blockchain Developer | UX/UI Design, Data Visualization |
